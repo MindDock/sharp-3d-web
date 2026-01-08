@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+python-multipart
+# We will install ml-sharp in editable mode which should pull its deps
+# pip install -e ./ml-sharp

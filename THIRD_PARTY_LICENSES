@@ -1,0 +1,79 @@
+# Third-Party Licenses
+
+This project incorporates code and models from the following open source projects:
+
+## ml-sharp
+
+- **Repository**: https://github.com/apple/ml-sharp
+- **Copyright**: Copyright (C) 2025 Apple Inc. All Rights Reserved.
+- **License**: Apple Proprietary License
+
+The ml-sharp model and code are subject to Apple's license terms. 
+See: backend/ml-sharp/LICENSE
+
+Key points:
+- Personal, non-exclusive license for use, reproduction, modification, and redistribution
+- Must retain copyright notices and disclaimers
+- Apple trademarks may not be used without permission
+- Provided "AS IS" without warranties
+
+## antimatter15/splat (WebGL Gaussian Splat Viewer)
+
+- **Repository**: https://github.com/antimatter15/splat
+- **Copyright**: Copyright (c) 2023 Kevin Kwok
+- **License**: MIT License
+
+```
+MIT License
+
+Copyright (c) 2023 Kevin Kwok
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Mediapipe
+
+- **Repository**: https://github.com/google/mediapipe
+- **Copyright**: Copyright 2023 The MediaPipe Authors
+- **License**: Apache License 2.0
+
+Used via CDN for face landmark detection in the frontend.
+See: https://github.com/google/mediapipe/blob/master/LICENSE
+
+## React
+
+- **Repository**: https://github.com/facebook/react
+- **Copyright**: Copyright (c) Meta Platforms, Inc. and affiliates.
+- **License**: MIT License
+
+## Vite
+
+- **Repository**: https://github.com/vitejs/vite
+- **Copyright**: Copyright (c) 2019-present, Yuxi (Evan) You and Vite contributors
+- **License**: MIT License
+
+## FastAPI
+
+- **Repository**: https://github.com/tiangolo/fastapi
+- **Copyright**: Copyright (c) 2018 Sebastián Ramírez
+- **License**: MIT License
+
+---
+
+For the complete license texts, please refer to the respective project repositories.
